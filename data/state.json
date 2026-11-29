@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-29T13:34:46.453485+08:00",
+  "checked_at": "2026-11-29T22:31:31.655471+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-11-29T13:15+08:00",
-    "temperature": 8.0,
-    "text": "阴",
-    "wind_speed": 36.0,
+    "time": "2026-11-29T22:15+08:00",
+    "temperature": 10.0,
+    "text": "晴",
+    "wind_speed": 40.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -13,7 +13,7 @@
   "risks": {
     "分钟降水": {
       "score": 1,
-      "message": "未来两小时分钟预报有降水，合计约2.8毫米，请留意雨雪。",
+      "message": "未来两小时分钟预报有降水，合计约3.1毫米，请留意雨雪。",
       "notified_at": "2026-11-29T13:34:46.453485+08:00"
     },
     "wind": {
