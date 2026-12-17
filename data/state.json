@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-17T23:38:49.219552+08:00",
+  "checked_at": "2026-12-18T03:58:10.747729+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-17T23:25+08:00",
-    "temperature": 0.0,
+    "time": "2026-12-18T03:48+08:00",
+    "temperature": -4.0,
     "text": "多云",
-    "wind_speed": 36.0,
+    "wind_speed": 26.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
