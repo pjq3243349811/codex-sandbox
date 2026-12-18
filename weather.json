@@ -1,83 +1,20 @@
 {
   "source": "qweather",
   "current": {
-    "time": "2026-12-18T16:37+08:00",
-    "temperature": -1.0,
-    "text": "阴",
-    "wind_speed": 22.0,
+    "time": "2026-12-18T23:15+08:00",
+    "temperature": -4.0,
+    "text": "多云",
+    "wind_speed": 6.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
   },
   "hourly": [
     {
-      "time": "2026-12-18T17:00+08:00",
-      "temperature": -2.0,
-      "text": "多云",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T18:00+08:00",
-      "temperature": -2.0,
-      "text": "多云",
-      "wind_speed": 36.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T19:00+08:00",
-      "temperature": -2.0,
-      "text": "多云",
-      "wind_speed": 36.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T20:00+08:00",
-      "temperature": -3.0,
-      "text": "多云",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T21:00+08:00",
-      "temperature": -3.0,
-      "text": "多云",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T22:00+08:00",
-      "temperature": -4.0,
-      "text": "多云",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-18T23:00+08:00",
-      "temperature": -4.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
       "time": "2026-12-19T00:00+08:00",
       "temperature": -5.0,
       "text": "晴",
-      "wind_speed": 32.0,
+      "wind_speed": 28.0,
       "gust": null,
       "precipitation": 0.0,
       "probability": 0.0
@@ -86,7 +23,7 @@
       "time": "2026-12-19T01:00+08:00",
       "temperature": -5.0,
       "text": "晴",
-      "wind_speed": 32.0,
+      "wind_speed": 28.0,
       "gust": null,
       "precipitation": 0.0,
       "probability": 0.0
@@ -95,7 +32,7 @@
       "time": "2026-12-19T02:00+08:00",
       "temperature": -5.0,
       "text": "晴",
-      "wind_speed": 32.0,
+      "wind_speed": 28.0,
       "gust": null,
       "precipitation": 0.0,
       "probability": 0.0
@@ -104,7 +41,7 @@
       "time": "2026-12-19T03:00+08:00",
       "temperature": -4.0,
       "text": "晴",
-      "wind_speed": 32.0,
+      "wind_speed": 28.0,
       "gust": null,
       "precipitation": 0.0,
       "probability": 0.0
@@ -147,7 +84,7 @@
     },
     {
       "time": "2026-12-19T08:00+08:00",
-      "temperature": -3.0,
+      "temperature": -4.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -165,7 +102,7 @@
     },
     {
       "time": "2026-12-19T10:00+08:00",
-      "temperature": -2.0,
+      "temperature": -3.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -174,7 +111,7 @@
     },
     {
       "time": "2026-12-19T11:00+08:00",
-      "temperature": -2.0,
+      "temperature": -3.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -183,7 +120,7 @@
     },
     {
       "time": "2026-12-19T12:00+08:00",
-      "temperature": -1.0,
+      "temperature": -3.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -192,7 +129,7 @@
     },
     {
       "time": "2026-12-19T13:00+08:00",
-      "temperature": -1.0,
+      "temperature": -2.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -201,7 +138,7 @@
     },
     {
       "time": "2026-12-19T14:00+08:00",
-      "temperature": 0.0,
+      "temperature": -2.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -210,7 +147,7 @@
     },
     {
       "time": "2026-12-19T15:00+08:00",
-      "temperature": -1.0,
+      "temperature": -3.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -219,7 +156,70 @@
     },
     {
       "time": "2026-12-19T16:00+08:00",
-      "temperature": -2.0,
+      "temperature": -4.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T17:00+08:00",
+      "temperature": -4.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T18:00+08:00",
+      "temperature": -5.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T19:00+08:00",
+      "temperature": -5.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T20:00+08:00",
+      "temperature": -6.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T21:00+08:00",
+      "temperature": -6.0,
+      "text": "晴",
+      "wind_speed": 32.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T22:00+08:00",
+      "temperature": -6.0,
+      "text": "晴",
+      "wind_speed": 28.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-19T23:00+08:00",
+      "temperature": -7.0,
       "text": "晴",
       "wind_speed": 32.0,
       "gust": null,
@@ -232,22 +232,22 @@
       "date": "2026-12-18",
       "text": "多云",
       "temp_min": -5.0,
-      "temp_max": -1.0,
+      "temp_max": -2.0,
       "precipitation": 0.0,
       "probability": null
     },
     {
       "date": "2026-12-19",
       "text": "晴",
-      "temp_min": -7.0,
-      "temp_max": 0.0,
+      "temp_min": -8.0,
+      "temp_max": -2.0,
       "precipitation": 0.0,
       "probability": null
     },
     {
       "date": "2026-12-20",
       "text": "晴",
-      "temp_min": -7.0,
+      "temp_min": -6.0,
       "temp_max": 2.0,
       "precipitation": 0.0,
       "probability": null
@@ -258,127 +258,127 @@
   ],
   "minute": {
     "code": "200",
-    "updateTime": "2026-12-18T16:35+08:00",
+    "updateTime": "2026-12-18T23:15+08:00",
     "fxLink": "https://www.qweather.com",
     "summary": "未来两小时无降水",
     "minutely": [
       {
-        "fxTime": "2026-12-18T16:35+08:00",
+        "fxTime": "2026-12-18T23:15+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T16:40+08:00",
+        "fxTime": "2026-12-18T23:20+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T16:45+08:00",
+        "fxTime": "2026-12-18T23:25+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T16:50+08:00",
+        "fxTime": "2026-12-18T23:30+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T16:55+08:00",
+        "fxTime": "2026-12-18T23:35+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:00+08:00",
+        "fxTime": "2026-12-18T23:40+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:05+08:00",
+        "fxTime": "2026-12-18T23:45+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:10+08:00",
+        "fxTime": "2026-12-18T23:50+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:15+08:00",
+        "fxTime": "2026-12-18T23:55+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:20+08:00",
+        "fxTime": "2026-12-19T00:00+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:25+08:00",
+        "fxTime": "2026-12-19T00:05+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:30+08:00",
+        "fxTime": "2026-12-19T00:10+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:35+08:00",
+        "fxTime": "2026-12-19T00:15+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:40+08:00",
+        "fxTime": "2026-12-19T00:20+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:45+08:00",
+        "fxTime": "2026-12-19T00:25+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:50+08:00",
+        "fxTime": "2026-12-19T00:30+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T17:55+08:00",
+        "fxTime": "2026-12-19T00:35+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:00+08:00",
+        "fxTime": "2026-12-19T00:40+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:05+08:00",
+        "fxTime": "2026-12-19T00:45+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:10+08:00",
+        "fxTime": "2026-12-19T00:50+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:15+08:00",
+        "fxTime": "2026-12-19T00:55+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:20+08:00",
+        "fxTime": "2026-12-19T01:00+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:25+08:00",
+        "fxTime": "2026-12-19T01:05+08:00",
         "precip": "0.00",
         "type": "snow"
       },
       {
-        "fxTime": "2026-12-18T18:30+08:00",
+        "fxTime": "2026-12-19T01:10+08:00",
         "precip": "0.00",
         "type": "snow"
       }
@@ -394,7 +394,7 @@
   },
   "air": {
     "metadata": {
-      "tag": "c62fc4862ef545ceabf62244410290f31470af4db724afd08d740e351876f99c",
+      "tag": "02a15814eeb9c9803d5cdaaddc15179dd53077cc1f53633a13e1fc97e96bb3f4",
       "attributions": [
         "https://developer.qweather.com/attribution.html"
       ]
@@ -403,8 +403,8 @@
       {
         "code": "cn-mee",
         "name": "AQI (CN)",
-        "aqi": 21,
-        "aqiDisplay": "21",
+        "aqi": 27,
+        "aqiDisplay": "27",
         "level": "1",
         "category": "优",
         "color": {
@@ -429,14 +429,14 @@
         "name": "PM 2.5",
         "fullName": "细颗粒物（PM2.5）",
         "concentration": {
-          "value": 9.0,
+          "value": 16.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 13,
-            "aqiDisplay": "13"
+            "aqi": 24,
+            "aqiDisplay": "24"
           }
         ]
       },
@@ -445,14 +445,14 @@
         "name": "PM 10",
         "fullName": "可吸入颗粒物（PM10）",
         "concentration": {
-          "value": 18.0,
+          "value": 27.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 19,
-            "aqiDisplay": "19"
+            "aqi": 27,
+            "aqiDisplay": "27"
           }
         ]
       },
@@ -461,14 +461,14 @@
         "name": "NO2",
         "fullName": "二氧化氮",
         "concentration": {
-          "value": 13.0,
+          "value": 39.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 7,
-            "aqiDisplay": "7"
+            "aqi": 20,
+            "aqiDisplay": "20"
           }
         ]
       },
@@ -477,14 +477,14 @@
         "name": "O3",
         "fullName": "臭氧",
         "concentration": {
-          "value": 65.0,
+          "value": 35.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 21,
-            "aqiDisplay": "21"
+            "aqi": 11,
+            "aqiDisplay": "11"
           }
         ]
       },
@@ -493,24 +493,8 @@
         "name": "SO2",
         "fullName": "二氧化硫",
         "concentration": {
-          "value": 8.0,
+          "value": 10.0,
           "unit": "μg/m³"
-        },
-        "subIndexes": [
-          {
-            "code": "cn-mee",
-            "aqi": 3,
-            "aqiDisplay": "3"
-          }
-        ]
-      },
-      {
-        "code": "co",
-        "name": "CO",
-        "fullName": "一氧化碳",
-        "concentration": {
-          "value": 0.4,
-          "unit": "mg/m³"
         },
         "subIndexes": [
           {
@@ -519,12 +503,28 @@
             "aqiDisplay": "4"
           }
         ]
+      },
+      {
+        "code": "co",
+        "name": "CO",
+        "fullName": "一氧化碳",
+        "concentration": {
+          "value": 0.5,
+          "unit": "mg/m³"
+        },
+        "subIndexes": [
+          {
+            "code": "cn-mee",
+            "aqi": 6,
+            "aqiDisplay": "6"
+          }
+        ]
       }
     ]
   },
   "indices": {
     "code": "200",
-    "updateTime": "2026-12-18T16:46+08:00",
+    "updateTime": "2026-12-18T23:24+08:00",
     "fxLink": "https://www.qweather.com/indices/ganjingzi-101070211.html",
     "daily": [
       {
@@ -573,7 +573,7 @@
         "name": "旅游指数",
         "level": "3",
         "category": "一般",
-        "text": "天空状况还是比较好的，但温度比较低，且风稍大，会让人感觉有点冷。外出请备上防风保暖衣物。"
+        "text": "天气较好，温度稍低，而且风稍大，让您感觉有些冷，会对外出有一定影响，外出注意防风保暖。"
       },
       {
         "date": "2026-12-18",
@@ -589,15 +589,15 @@
         "name": "舒适度指数",
         "level": "6",
         "category": "不舒适",
-        "text": "白天多云，且风力较强，您会感觉偏冷，不舒适，请注意添加衣物，以防感冒。"
+        "text": "白天天气较凉，且风力较强，您会感觉偏冷，不舒适，请注意添加衣物，以防感冒。"
       },
       {
         "date": "2026-12-18",
         "type": "9",
         "name": "感冒指数",
-        "level": "4",
-        "category": "极易发",
-        "text": "将有一次强降温过程，天气寒冷，且风力较强，极易发生感冒，请特别注意增加衣服保暖防寒。"
+        "level": "3",
+        "category": "易发",
+        "text": "天冷风大且昼夜温差也很大，易发生感冒，请注意适当增减衣服。"
       },
       {
         "date": "2026-12-18",
@@ -621,7 +621,7 @@
         "name": "太阳镜指数",
         "level": "2",
         "category": "需要",
-        "text": "白天根据户外光线情况，适时佩戴太阳镜"
+        "text": "白天天空晴朗，请适时佩戴太阳镜"
       },
       {
         "date": "2026-12-18",
@@ -651,9 +651,9 @@
         "date": "2026-12-18",
         "type": "16",
         "name": "防晒指数",
-        "level": "1",
-        "category": "弱",
-        "text": "属弱紫外辐射天气，长期在户外，建议涂擦SPF在8-12之间的防晒护肤品。"
+        "level": "2",
+        "category": "较弱",
+        "text": "紫外线强度较弱，建议涂擦SPF在12-15之间，PA+的防晒护肤品。"
       }
     ],
     "refer": {
@@ -665,7 +665,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T16:46:02.659083+08:00",
+  "updated_at": "2026-12-18T23:24:36.818496+08:00",
   "status": "ok",
   "location": {
     "name": "大连沙河口区",
@@ -680,72 +680,72 @@
   },
   "alert_text": "无提醒",
   "alerts": {
-    "checked_at": "2026-12-18T16:46:02.659083+08:00",
+    "checked_at": "2026-12-18T23:24:36.818496+08:00",
     "level": "正常",
     "changes": [],
-    "text": "大连沙河口天气｜2026-12-18 16:46（北京时间）\n无重要变化"
+    "text": "大连沙河口天气｜2026-12-18 23:24（北京时间）\n无重要变化"
   },
   "layers": {
     "fast": {
-      "slot": "2026-12-18T16:40:00+08:00",
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "slot": "2026-12-18T23:20:00+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-18T16:46:02.659083+08:00"
+      "updated_at": "2026-12-18T23:24:36.818496+08:00"
     },
     "medium": {
-      "slot": "2026-12-18T16:00:00+08:00",
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "slot": "2026-12-18T23:00:00+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-18T16:46:02.659083+08:00"
+      "updated_at": "2026-12-18T23:24:36.818496+08:00"
     },
     "slow": {
-      "slot": "2026-12-18T11:50:00+08:00",
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "slot": "2026-12-18T17:50:00+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-18T16:46:02.659083+08:00"
+      "updated_at": "2026-12-18T23:24:36.818496+08:00"
     }
   },
   "fields": {
     "current": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     },
     "minute": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     },
     "hourly": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     },
     "air": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     },
     "daily": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     },
     "indices": {
-      "checked_at": "2026-12-18T16:46:02.659083+08:00",
+      "checked_at": "2026-12-18T23:24:36.818496+08:00",
       "status": "ok",
-      "updated_at": "2026-12-18T16:46:02.659083+08:00",
+      "updated_at": "2026-12-18T23:24:36.818496+08:00",
       "error": null
     }
   },
-  "checked_at": "2026-12-18T16:46:02.659083+08:00",
+  "checked_at": "2026-12-18T23:24:36.818496+08:00",
   "error": null
 }
