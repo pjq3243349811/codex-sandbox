@@ -1,16 +1,22 @@
 {
-  "checked_at": "2026-12-19T07:22:22.356462+08:00",
+  "checked_at": "2026-12-19T10:26:34.771647+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-19T07:05+08:00",
-    "temperature": -2.0,
+    "time": "2026-12-19T10:15+08:00",
+    "temperature": -1.0,
     "text": "阴",
-    "wind_speed": 11.0,
+    "wind_speed": 15.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
   },
-  "risks": {},
+  "risks": {
+    "降温": {
+      "score": 2,
+      "message": "未来24小时较当前降温8.0℃，注意调整衣物。",
+      "notified_at": "2026-12-19T10:26:34.771647+08:00"
+    }
+  },
   "location": {
     "name": "大连沙河口区",
     "latitude": 38.88,
