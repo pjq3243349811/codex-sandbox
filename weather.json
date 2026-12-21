@@ -1,69 +1,15 @@
 {
   "source": "qweather",
   "current": {
-    "time": "2026-12-21T09:37+08:00",
-    "temperature": 2.0,
+    "time": "2026-12-21T15:37+08:00",
+    "temperature": 3.0,
     "text": "多云",
-    "wind_speed": 12.0,
+    "wind_speed": 18.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
   },
   "hourly": [
-    {
-      "time": "2026-12-21T10:00+08:00",
-      "temperature": 0.0,
-      "text": "晴",
-      "wind_speed": 25.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-21T11:00+08:00",
-      "temperature": 1.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-21T12:00+08:00",
-      "temperature": 3.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-21T13:00+08:00",
-      "temperature": 3.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-21T14:00+08:00",
-      "temperature": 4.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
-    {
-      "time": "2026-12-21T15:00+08:00",
-      "temperature": 3.0,
-      "text": "晴",
-      "wind_speed": 32.0,
-      "gust": null,
-      "precipitation": 0.0,
-      "probability": 0.0
-    },
     {
       "time": "2026-12-21T16:00+08:00",
       "temperature": 1.0,
@@ -225,6 +171,60 @@
       "gust": null,
       "precipitation": 0.0,
       "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T10:00+08:00",
+      "temperature": 4.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T11:00+08:00",
+      "temperature": 5.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T12:00+08:00",
+      "temperature": 5.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T13:00+08:00",
+      "temperature": 6.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T14:00+08:00",
+      "temperature": 6.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
+    },
+    {
+      "time": "2026-12-22T15:00+08:00",
+      "temperature": 5.0,
+      "text": "晴",
+      "wind_speed": 25.0,
+      "gust": null,
+      "precipitation": 0.0,
+      "probability": 0.0
     }
   ],
   "daily": [
@@ -239,7 +239,7 @@
     {
       "date": "2026-12-22",
       "text": "晴",
-      "temp_min": 0.0,
+      "temp_min": 1.0,
       "temp_max": 6.0,
       "precipitation": 0.0,
       "probability": null
@@ -248,7 +248,7 @@
       "date": "2026-12-23",
       "text": "晴",
       "temp_min": -4.0,
-      "temp_max": 5.0,
+      "temp_max": 6.0,
       "precipitation": 0.0,
       "probability": null
     }
@@ -258,127 +258,127 @@
   ],
   "minute": {
     "code": "200",
-    "updateTime": "2026-12-21T09:40+08:00",
+    "updateTime": "2026-12-21T15:50+08:00",
     "fxLink": "https://www.qweather.com",
     "summary": "未来两小时无降水",
     "minutely": [
       {
-        "fxTime": "2026-12-21T09:40+08:00",
+        "fxTime": "2026-12-21T15:50+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T09:45+08:00",
+        "fxTime": "2026-12-21T15:55+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T09:50+08:00",
+        "fxTime": "2026-12-21T16:00+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T09:55+08:00",
+        "fxTime": "2026-12-21T16:05+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:00+08:00",
+        "fxTime": "2026-12-21T16:10+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:05+08:00",
+        "fxTime": "2026-12-21T16:15+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:10+08:00",
+        "fxTime": "2026-12-21T16:20+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:15+08:00",
+        "fxTime": "2026-12-21T16:25+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:20+08:00",
+        "fxTime": "2026-12-21T16:30+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:25+08:00",
+        "fxTime": "2026-12-21T16:35+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:30+08:00",
+        "fxTime": "2026-12-21T16:40+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:35+08:00",
+        "fxTime": "2026-12-21T16:45+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:40+08:00",
+        "fxTime": "2026-12-21T16:50+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:45+08:00",
+        "fxTime": "2026-12-21T16:55+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:50+08:00",
+        "fxTime": "2026-12-21T17:00+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T10:55+08:00",
+        "fxTime": "2026-12-21T17:05+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:00+08:00",
+        "fxTime": "2026-12-21T17:10+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:05+08:00",
+        "fxTime": "2026-12-21T17:15+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:10+08:00",
+        "fxTime": "2026-12-21T17:20+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:15+08:00",
+        "fxTime": "2026-12-21T17:25+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:20+08:00",
+        "fxTime": "2026-12-21T17:30+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:25+08:00",
+        "fxTime": "2026-12-21T17:35+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:30+08:00",
+        "fxTime": "2026-12-21T17:40+08:00",
         "precip": "0.00",
         "type": "rain"
       },
       {
-        "fxTime": "2026-12-21T11:35+08:00",
+        "fxTime": "2026-12-21T17:45+08:00",
         "precip": "0.00",
         "type": "rain"
       }
@@ -394,7 +394,7 @@
   },
   "air": {
     "metadata": {
-      "tag": "902e2e945f1882fae9fae7623757f03d15bf35fbe35749141e8bfbb107340dd5",
+      "tag": "9652d7f775e5ab1fb7a2dd4c6cf6ccefa3dc532d673dabb632e73d490deb1bef",
       "attributions": [
         "https://developer.qweather.com/attribution.html"
       ]
@@ -403,8 +403,8 @@
       {
         "code": "cn-mee",
         "name": "AQI (CN)",
-        "aqi": 85,
-        "aqiDisplay": "85",
+        "aqi": 64,
+        "aqiDisplay": "64",
         "level": "2",
         "category": "良",
         "color": {
@@ -433,14 +433,14 @@
         "name": "PM 2.5",
         "fullName": "细颗粒物（PM2.5）",
         "concentration": {
-          "value": 52.0,
+          "value": 42.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 85,
-            "aqiDisplay": "85"
+            "aqi": 64,
+            "aqiDisplay": "64"
           }
         ]
       },
@@ -449,14 +449,14 @@
         "name": "PM 10",
         "fullName": "可吸入颗粒物（PM10）",
         "concentration": {
-          "value": 68.0,
+          "value": 59.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 63,
-            "aqiDisplay": "63"
+            "aqi": 57,
+            "aqiDisplay": "57"
           }
         ]
       },
@@ -465,14 +465,14 @@
         "name": "NO2",
         "fullName": "二氧化氮",
         "concentration": {
-          "value": 42.0,
+          "value": 24.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 21,
-            "aqiDisplay": "21"
+            "aqi": 13,
+            "aqiDisplay": "13"
           }
         ]
       },
@@ -481,14 +481,14 @@
         "name": "O3",
         "fullName": "臭氧",
         "concentration": {
-          "value": 20.0,
+          "value": 63.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 7,
-            "aqiDisplay": "7"
+            "aqi": 20,
+            "aqiDisplay": "20"
           }
         ]
       },
@@ -497,7 +497,7 @@
         "name": "SO2",
         "fullName": "二氧化硫",
         "concentration": {
-          "value": 9.0,
+          "value": 10.0,
           "unit": "μg/m³"
         },
         "subIndexes": [
@@ -513,14 +513,14 @@
         "name": "CO",
         "fullName": "一氧化碳",
         "concentration": {
-          "value": 1.1,
+          "value": 0.7,
           "unit": "mg/m³"
         },
         "subIndexes": [
           {
             "code": "cn-mee",
-            "aqi": 12,
-            "aqiDisplay": "12"
+            "aqi": 8,
+            "aqiDisplay": "8"
           }
         ]
       }
@@ -528,7 +528,7 @@
   },
   "indices": {
     "code": "200",
-    "updateTime": "2026-12-21T06:50+08:00",
+    "updateTime": "2026-12-21T15:57+08:00",
     "fxLink": "https://www.qweather.com/indices/ganjingzi-101070211.html",
     "daily": [
       {
@@ -543,9 +543,9 @@
         "date": "2026-12-21",
         "type": "2",
         "name": "洗车指数",
-        "level": "1",
-        "category": "适宜",
-        "text": "适宜洗车，未来持续两天无雨天气较好，适合擦洗汽车，蓝天白云、风和日丽将伴您的车子连日洁净。"
+        "level": "2",
+        "category": "较适宜",
+        "text": "较适宜洗车，未来持续两天无雨，但考虑风力较大，擦洗一新的汽车会蒙上灰尘。"
       },
       {
         "date": "2026-12-21",
@@ -599,9 +599,9 @@
         "date": "2026-12-21",
         "type": "9",
         "name": "感冒指数",
-        "level": "2",
-        "category": "较易发",
-        "text": "虽然温度适宜但风力较大，仍较易发生感冒，体质较弱的朋友请注意适当防护。"
+        "level": "3",
+        "category": "易发",
+        "text": "昼夜温差大，风力较强，易发生感冒，请注意适当增减衣服，加强自我防护避免感冒。"
       },
       {
         "date": "2026-12-21",
@@ -669,7 +669,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T09:48:25.882582+08:00",
+  "updated_at": "2026-12-21T15:57:12.524210+08:00",
   "status": "ok",
   "location": {
     "name": "大连沙河口区",
@@ -684,72 +684,72 @@
   },
   "alert_text": "无提醒",
   "alerts": {
-    "checked_at": "2026-12-21T09:48:25.882582+08:00",
+    "checked_at": "2026-12-21T15:57:12.524210+08:00",
     "level": "正常",
     "changes": [],
-    "text": "大连沙河口天气｜2026-12-21 09:48（北京时间）\n无重要变化"
+    "text": "大连沙河口天气｜2026-12-21 15:57（北京时间）\n无重要变化"
   },
   "layers": {
     "fast": {
-      "slot": "2026-12-21T09:40:00+08:00",
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "slot": "2026-12-21T15:50:00+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-21T09:48:25.882582+08:00"
+      "updated_at": "2026-12-21T15:57:12.524210+08:00"
     },
     "medium": {
-      "slot": "2026-12-21T09:00:00+08:00",
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "slot": "2026-12-21T15:00:00+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-21T09:48:25.882582+08:00"
+      "updated_at": "2026-12-21T15:57:12.524210+08:00"
     },
     "slow": {
-      "slot": "2026-12-21T05:50:00+08:00",
-      "checked_at": "2026-12-21T06:50:21.356511+08:00",
+      "slot": "2026-12-21T11:50:00+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
       "failed_fields": [],
-      "updated_at": "2026-12-21T06:50:21.356511+08:00"
+      "updated_at": "2026-12-21T15:57:12.524210+08:00"
     }
   },
   "fields": {
     "current": {
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T09:48:25.882582+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     },
     "minute": {
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T09:48:25.882582+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     },
     "hourly": {
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T09:48:25.882582+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     },
     "air": {
-      "checked_at": "2026-12-21T09:48:25.882582+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T09:48:25.882582+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     },
     "daily": {
-      "checked_at": "2026-12-21T06:50:21.356511+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T06:50:21.356511+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     },
     "indices": {
-      "checked_at": "2026-12-21T06:50:21.356511+08:00",
+      "checked_at": "2026-12-21T15:57:12.524210+08:00",
       "status": "ok",
-      "updated_at": "2026-12-21T06:50:21.356511+08:00",
+      "updated_at": "2026-12-21T15:57:12.524210+08:00",
       "error": null
     }
   },
-  "checked_at": "2026-12-21T09:48:25.882582+08:00",
+  "checked_at": "2026-12-21T15:57:12.524210+08:00",
   "error": null
 }
