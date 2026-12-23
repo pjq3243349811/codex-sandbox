@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-23T18:55:05.723496+08:00",
+  "checked_at": "2026-12-24T01:43:34.545338+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-23T18:37+08:00",
-    "temperature": 2.0,
-    "text": "霾",
-    "wind_speed": 28.0,
+    "time": "2026-12-24T01:25+08:00",
+    "temperature": -2.0,
+    "text": "阴",
+    "wind_speed": 36.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -15,11 +15,6 @@
       "score": 1,
       "message": "未来24小时大风：最大风速43公里/小时，阵风数据未知。",
       "notified_at": "2026-12-23T11:39:24.949010+08:00"
-    },
-    "降温": {
-      "score": 2,
-      "message": "未来24小时较当前降温8.0℃，注意调整衣物。",
-      "notified_at": "2026-12-23T07:39:22.854523+08:00"
     }
   },
   "location": {
