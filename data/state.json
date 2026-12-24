@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-25T00:45:27.555459+08:00",
+  "checked_at": "2026-12-25T05:38:47.732115+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-25T00:37+08:00",
-    "temperature": -6.0,
+    "time": "2026-12-25T05:15+08:00",
+    "temperature": -8.0,
     "text": "阴",
-    "wind_speed": 36.0,
+    "wind_speed": 42.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
