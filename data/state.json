@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-30T15:59:33.138039+08:00",
+  "checked_at": "2026-12-30T23:57:23.436888+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-30T15:48+08:00",
-    "temperature": 5.0,
+    "time": "2026-12-30T23:48+08:00",
+    "temperature": 3.0,
     "text": "阴",
-    "wind_speed": 23.0,
+    "wind_speed": 6.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -13,7 +13,7 @@
   "risks": {
     "wind": {
       "score": 1,
-      "message": "未来24小时大风：最大风速43公里/小时，阵风数据未知。",
+      "message": "未来24小时大风：最大风速46公里/小时，阵风数据未知。",
       "notified_at": "2026-12-30T09:11:01.986522+08:00"
     },
     "降温": {
