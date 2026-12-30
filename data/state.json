@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-30T09:11:01.986522+08:00",
+  "checked_at": "2026-12-30T15:59:33.138039+08:00",
   "source": "qweather",
   "current": {
-    "time": "2026-12-30T08:48+08:00",
-    "temperature": 4.0,
+    "time": "2026-12-30T15:48+08:00",
+    "temperature": 5.0,
     "text": "阴",
-    "wind_speed": 37.0,
+    "wind_speed": 23.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -17,9 +17,9 @@
       "notified_at": "2026-12-30T09:11:01.986522+08:00"
     },
     "降温": {
-      "score": 2,
-      "message": "未来24小时较当前降温10.0℃，注意调整衣物。",
-      "notified_at": "2026-12-30T09:11:01.986522+08:00"
+      "score": 3,
+      "message": "未来24小时较当前降温12.0℃，注意调整衣物。",
+      "notified_at": "2026-12-30T15:59:33.138039+08:00"
     }
   },
   "location": {
