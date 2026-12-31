@@ -1,11 +1,11 @@
 {
-  "checked_at": "2027-01-01T01:23:22.760564+08:00",
+  "checked_at": "2027-01-01T06:45:50.036695+08:00",
   "source": "qweather",
   "current": {
-    "time": "2027-01-01T01:15+08:00",
-    "temperature": -10.0,
+    "time": "2027-01-01T06:37+08:00",
+    "temperature": -11.0,
     "text": "多云",
-    "wind_speed": 40.0,
+    "wind_speed": 15.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -18,7 +18,7 @@
     },
     "升温": {
       "score": 2,
-      "message": "未来24小时较当前升温9.0℃，注意调整衣物。",
+      "message": "未来24小时较当前升温10.0℃，注意调整衣物。",
       "notified_at": "2027-01-01T01:23:22.760564+08:00"
     }
   },
