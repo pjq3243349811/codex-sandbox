@@ -1,11 +1,11 @@
 {
-  "checked_at": "2027-01-01T11:18:17.519899+08:00",
+  "checked_at": "2027-01-01T19:28:01.224170+08:00",
   "source": "qweather",
   "current": {
-    "time": "2027-01-01T11:05+08:00",
-    "temperature": -5.0,
+    "time": "2027-01-01T19:05+08:00",
+    "temperature": -2.0,
     "text": "多云",
-    "wind_speed": 24.0,
+    "wind_speed": 31.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
@@ -13,12 +13,7 @@
   "risks": {
     "wind": {
       "score": 1,
-      "message": "未来24小时大风：最大风速46公里/小时，阵风数据未知。",
-      "notified_at": "2027-01-01T11:18:17.519899+08:00"
-    },
-    "实况温变": {
-      "score": 2,
-      "message": "较上次检查气温变化+6.0℃。",
+      "message": "未来24小时大风：最大风速43公里/小时，阵风数据未知。",
       "notified_at": "2027-01-01T11:18:17.519899+08:00"
     }
   },
