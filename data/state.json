@@ -1,11 +1,11 @@
 {
-  "checked_at": "2027-01-02T02:58:56.017230+08:00",
+  "checked_at": "2027-01-02T08:32:48.520090+08:00",
   "source": "qweather",
   "current": {
-    "time": "2027-01-02T02:48+08:00",
-    "temperature": -4.0,
+    "time": "2027-01-02T08:15+08:00",
+    "temperature": -6.0,
     "text": "多云",
-    "wind_speed": 39.0,
+    "wind_speed": 24.0,
     "gust": null,
     "precipitation": 0.0,
     "probability": null
